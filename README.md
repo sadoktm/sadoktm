@@ -16,7 +16,7 @@
 
 ## 🛡️ About Me
 
-Security-minded developer focusing on **defensive security, networking, and Managed Detection & Response (MDR)**. I combine hands-on security work, including a background in penetration testing, with a solid backend and database foundation, and I'm actively growing my skills toward a career as a cybersecurity specialist.
+Security-minded developer focusing on **defensive security, networking, and Managed Detection & Response (MDR)**. I combine hands-on security work, including skills in penetration testing, with a solid backend and database foundation, and I'm actively growing my skills toward a career as a cybersecurity specialist.
 
 Alongside this, I run **[Vevio](https://www.veviostudio.com/)**, a small Norwegian studio building websites and Shopify stores for businesses — which is where a lot of my production experience with shipping, hosting, and maintaining real systems comes from.
 
